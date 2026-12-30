@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LearnChinese Browser</title>
+  <style>
+    :root {
+      --bg: #F6F7FB;
+      --card: #FFFFFF;
+      --text: #11131F;
+      --muted: #5A6075;
+      --border: #E3E6F0;
+      --coral: #FF5C5C;
+      --amber: #FBBF24;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11131F;
+        --card: #1B1F30;
+        --text: #F4F6FB;
+        --muted: #A1A8C0;
+        --border: #2B314A;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--coral), var(--amber));
+      color: #fff;
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 1.75rem; }
+    .hero p { margin: 0; opacity: 0.92; font-size: 0.95rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { margin-top: 0; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    strong { color: var(--text); }
+    a { color: var(--coral); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Privacy Policy</h1>
+      <p>LearnChinese Browser (<code>com.koceplab.learnchinesebrowser</code>) · Last updated: December 2026</p>
+    </div>
+
+    <div class="card">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>LearnChinese Browser</strong> is designed with privacy first. We do not operate a backend server,
+        we do not require user accounts, and we do not collect, sell, or share your personal data.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>The following data is stored exclusively on your Android device using local storage (Room SQLite &amp; SharedPreferences) and never sent to the developer:</p>
+      <ul>
+        <li>Browsing history, bookmarks, pinned links, and open tabs.</li>
+        <li>Saved Mandarin flashcards, example sentences, spaced-repetition (SRS) progress, and word lookup counts.</li>
+        <li>App preferences (Pinyin display mode, speech speed, selected TTS voice, search engine, and browser settings).</li>
+      </ul>
+      <p>You can clear browsing history, cookies, cache, and translation cache anytime from <strong>Settings → Browser</strong>, or remove all data by uninstalling the app.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Offline Translation &amp; Text-to-Speech</h2>
+      <ul>
+        <li><strong>Google ML Kit On-Device Translation:</strong> English ↔ Simplified Chinese translation runs offline directly on your device. An initial one-time language model download from Google servers is required.</li>
+        <li><strong>Text-to-Speech (TTS):</strong> Word pronunciation and Audio Loop playback use Android's built-in on-device Text-to-Speech engine.</li>
+        <li><strong>Pinyin &amp; Example Sentences:</strong> Pinyin annotations and bundled short textbook example sentences run 100% offline on-device.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Internet &amp; Third-Party Websites</h2>
+      <p>
+        As a web browser, LearnChinese Browser connects directly to the websites you choose to visit via Android WebView.
+        Those third-party websites may collect data or set cookies according to their own privacy policies.
+      </p>
+      <p>
+        When you type in the address bar, optional search autocomplete queries are sent directly to your selected search engine
+        (Google, DuckDuckGo, Bing, or Baidu) to provide live search suggestions.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>5. Open-Source Attribution</h2>
+      <p>
+        Bundled short Simplified Chinese–English example sentences are sourced from
+        <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba.org</a> under the
+        <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noopener">CC-BY 2.0 France</a> license.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, please open an issue on our GitHub repository:
+        <a href="https://github.com/kocep-lab/Chinese-Translator-Browser/issues" target="_blank" rel="noopener">
+          github.com/kocep-lab/Chinese-Translator-Browser
+        </a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
